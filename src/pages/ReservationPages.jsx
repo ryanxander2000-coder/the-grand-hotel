@@ -153,6 +153,7 @@ export function MyReservationPage() {
       <div className="intro-kicker">YOUR VISIT TO THE GRAND TABLE</div>
       <h1 className="route-page-title" id="my-reservation-title">MY RESERVATION</h1>
       <p className="reservation-intro">Keep these details handy for your visit.</p>
+      <p className="reservation-intro">Reserve a table to experience the pinnacle of fine dining.</p>
       <div className="confirmation-number-card"><span>RESERVATION NUMBER</span><strong>{selectedReservation.reservationNumber}</strong></div>
       <div className="confirmation-summary">
         <div><span>GUEST NAME</span><strong>{selectedReservation.name}</strong></div>

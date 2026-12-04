@@ -88,7 +88,7 @@ function SiteHeader({ navigationRef }) {
         >
           <span className="nav-glass-pill" style={desktopPillStyle} aria-hidden="true" />
           <NavLink to="/" end className={navClassName} {...desktopPillHandlers}>Home</NavLink>
-          <Link to="/#experience" {...desktopPillHandlers}>Experience</Link>
+          <Link to="/reservation" {...desktopPillHandlers}>Experience</Link>
           <div className="menu-nav-item">
             <NavLink to="/menu" className={navClassName} {...desktopPillHandlers}>
               Menu <ChevronDown size={12} aria-hidden="true" />
@@ -145,7 +145,7 @@ function SiteHeader({ navigationRef }) {
           <X size={23} />
         </button>
         <NavLink to="/" end className={navClassName} onClick={closeMenu} {...mobilePillHandlers}>Home</NavLink>
-        <Link to="/#experience" onClick={closeMenu} {...mobilePillHandlers}>Experience</Link>
+        <Link to="/reservation" onClick={closeMenu} {...mobilePillHandlers}>Experience</Link>
         <NavLink to="/menu" className={navClassName} onClick={closeMenu} {...mobilePillHandlers}>Menu</NavLink>
         <NavLink to="/reviews" className={navClassName} onClick={closeMenu} {...mobilePillHandlers}>Reviews</NavLink>
         <NavLink to="/branches" className={navClassName} onClick={closeMenu} {...mobilePillHandlers}>Branches</NavLink>
